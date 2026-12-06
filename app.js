@@ -1,5 +1,5 @@
 /* ===== 연락처 (바꾸려면 여기와 index.html 두 곳의 전화번호·카카오 주소를 같이 고치세요) ===== */
-var TEL="0313145864",TELV="031-314-5864",TEL2="01099895864",TELV2="010-9989-5864",KAKAO="https://pf.kakao.com/_lQaxbn";
+var TEL="0313145864",TELV="031-314-5864",TEL2="01099895864",TELV2="010-9989-5864",KAKAO="https://pf.kakao.com/_lQaxbn/chat";
 
 /* ===== 페이지 기본 정보 ===== */
 var P={
