@@ -33,6 +33,7 @@ var LPP=[["마술사 아저씨","2분",0,"우당탕탕 마술사 아저씨의 �
 
 /* ===== 조각 만드는 함수 ===== */
 function video(){return '<div class="vid"><video controls preload="metadata" playsinline poster="video/lightshow_poster.jpg" src="video/lightshow_web.mp4" aria-label="라이트 픽쳐쇼 공연 소개 영상"></video></div>'}
+function bvideo(){return '<div class="vid"><video controls preload="metadata" playsinline poster="video/bangul_poster.jpg" src="video/bangul_web.mp4" aria-label="방울가게 공연 홍보 영상"></video></div>'}
 function strip(items,round){return '<div class="strip'+(round?' round':'')+'">'+items.map(function(x){return '<img src="'+x[0]+'" alt="'+x[1]+'" loading="lazy">'}).join("")+'</div>'}
 function steps(arr){return '<ol class="steps">'+arr.map(function(x){return '<li><div><b>'+x[0]+'</b>'+(x[1]?'<span>'+x[1]+'</span>':'')+'</div></li>'}).join("")+'</ol>'}
 function more(title,html,open){return '<details'+(open?' open':'')+'><summary>'+title+'</summary>'+html+'</details>'}
@@ -52,7 +53,7 @@ function bb(street){
  return prog({c:"#2f9e9e",title:"방울가게",en:"Bubble Shop",kind:"버블 퍼포먼스 거리극 · 참여형",hl:"순간의 기억을 방울에 담아 추억으로 선물해드립니다.",
   desc:(street?["탱쇼와 함께 거리·축제 무대에서 만날 수 있는 참여형 버블 퍼포먼스입니다."]:[]).concat(["방울가게는 사람들의 소중한 기억과 이야기를 작은 방울에 담아 펼쳐내는 참여형 거리공연입니다. 비눗방울과 함께 마술, 서커스까지 관객과 함께 즐길 수 있어요."]),
   facts:facts([["공연 장르","버블 · 마술 · 서커스"],["러닝타임","30분"],["셋업 / 철수","5분 / 10분"],["관람 대상","전 연령"]],1),
-  imgs:strip([["images/p_4e39dd82cc.jpg","방울가게 방울 카트를 끌고 등장하는 마브"],["images/p_102e506200.jpg","방울가게 카트 앞에서 비눗방울을 부는 모습"],["images/p_6f84d23e82.jpg","방울가게 긴 막대로 만드는 대형 비눗방울"],["images/p_6fdc81fcbf.jpg","방울가게 하늘 가득 떠오르는 비눗방울"],["images/p_63a15b99a1.jpg","방울가게 커다란 비눗방울과 함께하는 공연"],["images/p_07f8917852.jpg","방울가게 카트와 비눗방울 공연 장면"]]),
+  imgs:bvideo()+strip([["images/p_4e39dd82cc.jpg","방울가게 방울 카트를 끌고 등장하는 마브"],["images/p_102e506200.jpg","방울가게 카트 앞에서 비눗방울을 부는 모습"],["images/p_6f84d23e82.jpg","방울가게 긴 막대로 만드는 대형 비눗방울"],["images/p_6fdc81fcbf.jpg","방울가게 하늘 가득 떠오르는 비눗방울"],["images/p_63a15b99a1.jpg","방울가게 커다란 비눗방울과 함께하는 공연"],["images/p_07f8917852.jpg","방울가게 카트와 비눗방울 공연 장면"]]),
   extra:more("이야기",'<p>거리 한편에 작은 가게가 나타납니다. 이동형 카트를 끌고 등장한 공연자 \'마브\'가 거리 한복판에 \'방울가게\' 오픈을 준비해요.</p><p>이 가게는 돈을 받고 물건을 파는 곳이 아니라, 사람들의 감정을 받아들이는 곳입니다. 아이와 축제에 놀러 와 행복한 마음, 일상에 지쳐 쉬러 온 마음까지. 오늘 어떤 감정을 가진 사람이든 그 기억을 방울에 담아 이야기로 보여 줍니다.</p>',1)+
    more("만든 이유",'<p>일상 속에서 사라져 가는 기억과 감정을 하나의 소중한 보물처럼 바라보고, 공연으로 관객과 함께 나누고 싶었습니다. 비눗방울은 각자의 추억과 감정이 담길 수 있는 특별한 매개체입니다. 기억을 추억으로 만들어 드리고 싶은 어느 방울가게 사장님의 이야기예요.</p>',1)+
    more("공연 환경 안내",'<ul class="list"><li>헬륨 버블이 하늘 높이 올라가는 장면이 있어, 천장이 없는 야외에서 진행하는 것이 좋아요.</li><li>바닥에 버블액이 많이 흐를 수 있어요.</li><li>비가 오면 공연이 어려워요.</li><li>야간 공연은 전체 조명이 필요해요.</li><li>무대 세트: 방울 카트(1500 × 800 × 3200mm), 입간판, 버블 테이블</li></ul>')});
