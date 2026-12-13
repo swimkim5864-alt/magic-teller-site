@@ -158,7 +158,7 @@ footer a{text-decoration:none}
 .acts .s{border:1.5px solid var(--ink)}
 .stage{padding:0 clamp(12px,3vw,40px) clamp(40px,6vw,80px)}
 .frame{max-width:1440px;margin:0 auto;aspect-ratio:16/9;overflow:hidden;background:var(--disc);border-radius:36px;transform:scale(.82);will-change:transform,border-radius}
-.frame video{width:100%;height:100%;object-fit:cover;display:block}
+.frame video{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
 .say{font:700 clamp(30px,5.4vw,76px)/1.28 var(--serif);letter-spacing:-.035em;margin:0;max-width:20em}
 .say span{opacity:.16;transition:opacity .25s}
 .say span.on{opacity:1}
