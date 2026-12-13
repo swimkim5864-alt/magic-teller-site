@@ -72,7 +72,7 @@ function home(){
  return '<section class="hero2"><h1 class="big">마술로<br>이야기를 전하다</h1><p class="lead">마술이 끝나도, 이야기는 남습니다.<br>불빛과 비눗방울, 풍선이 함께하는 매직텔러의 무대.</p><div class="acts"><a class="p" href="#kids">공연 보기</a><a class="s" href="#contact">공연 문의</a></div></section>'+
  '<div class="stage bleed"><div class="frame"><video src="video/hero2.mp4" poster="video/hero2_poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="매직텔러 라이트 픽쳐쇼 공연 하이라이트"></video></div></div>'+
  '<section class="sec"><p class="say">'+say("매직텔러는 마술을 통해 이야기를 전하는 공연 팀입니다. 신기한 마술이 끝나면 마음에 남는 이야기가 함께 남도록, 장소와 관객에 맞춰 공연을 만들어 왔습니다.")+'</p><p class="say-sub">어린이집과 유치원, 거리, 도서관, 학교까지. 무대가 어디든 그곳에 어울리는 이야기를 들고 찾아갑니다.</p></section>'+
- '<section class="sec"><h2 class="solo">무대 위 장면</h2>'+strip([[LPI.lp_stars,"별 모양 LED 불빛 퍼포먼스"],[IMG.bubble_1,"방울가게 비눗방울 공연"],[IMG.balloon_0,"풍선 마술 공연"],[IMG.friend_0,"마술인형극 나랑 친구할래?"],[LPI.lp_led,"비쥬얼 포이 LED 퍼포먼스"]])+'</section>'+
+ '<section class="sec"><h2 class="solo">무대 위 장면</h2>'+strip([[LPI.lp_stars,"별 모양 LED 불빛 퍼포먼스"],["images/p_4e39dd82cc.jpg","방울가게 방울 카트를 끌고 등장하는 마브"],[LPI.lp_magic,"매직쇼 공연"],["images/p_6fdc81fcbf.jpg","방울가게 하늘 가득 떠오르는 비눗방울"],[LPI.lp_led,"비쥬얼 포이 LED 퍼포먼스"]])+'</section>'+
  sec("2014년부터 무대에 서왔습니다",'<ul class="list"><li>서울 시청 광장 버스킹 (2014)</li><li>부산 국제 매직 페스티벌 게스트 (2015)</li><li>롯데월드 롯데몰 조이 씨어터 (2018)</li><li>케이윌 콘서트 게스트 (2019)</li><li>경기 예술의전당 무대기술×라이브 퍼포먼스 (2020)</li></ul><p><a href="#kids">전체 공연 이력 보기</a></p>')+
  '<section class="sec"><h2 class="solo">공연 보기</h2>'+idx()+'</section>'+CT}
 
