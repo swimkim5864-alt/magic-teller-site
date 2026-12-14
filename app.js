@@ -77,9 +77,11 @@ function home(){
  '<section class="sec"><h2 class="solo">공연 보기</h2>'+idx()+'</section>'+CT}
 
 function kids(){
- var list=S.map(function(s){return prog({c:s.c,title:s.n,kind:s.t,hl:s.h,desc:[s.d],time:s.time,
-  imgs:(s.n==="라이트 픽쳐쇼"?video():"")+strip(s.p.map(function(k,i){return [IMG[k],s.a+" "+(i+1)]}),s.o),extra:more("공연 구성 보기",steps(s.steps))})}).join("");
- return head("kids")+'<section class="sec"><h2 class="solo">공연 프로그램 5가지</h2>'+list+'</section>'+
+ var one=function(s){return prog({c:s.c,title:s.n,kind:s.t,hl:s.h,desc:[s.d],time:s.time,
+  imgs:(s.n==="라이트 픽쳐쇼"?video():"")+strip(s.p.map(function(k,i){return [IMG[k],s.a+" "+(i+1)]}),s.o),extra:more("공연 구성 보기",steps(s.steps))})};
+ var grp=function(names){return names.map(function(n){return one(S.filter(function(s){return s.n===n})[0])}).join("")};
+ return head("kids")+'<section class="sec"><h2 class="solo">퍼포먼스 공연</h2>'+grp(["라이트 픽쳐쇼","매직 버블쇼","벌룬 페스티벌"])+'</section>'+
+ '<section class="sec"><h2 class="solo">마술 인형극</h2>'+grp(["나랑 친구할래?","을러의 엉망진창 하루"])+'</section>'+
  sec("공연 준비는 간단해요",'<p>공연에 필요한 장비와 시설은 모두 갖추고 있어요.</p><p>아이들이 모일 장소만 준비해 주세요. 공연 후에는 아이들과 함께하는 사진촬영 시간도 있어요.</p>')+others("kids")+CT}
 
 function street(){
