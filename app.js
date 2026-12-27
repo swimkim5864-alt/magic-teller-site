@@ -6,9 +6,10 @@ var P={
  kids:{n:"어린이 공연",s:"어린이집 · 유치원",d:"아이들의 눈높이에 맞춘 참여형 마술 이야기 공연입니다. 함께 소리치고 따라 하며 이야기 속 주인공이 됩니다.",lead:"공연의 주인공은 바로 우리 아이들! 직접 참여해 함께 만들어 가는 체험형 공연 프로그램입니다.",who:"영유아 · 유치부",where:"원 내 강당 · 교실",prog:"마술 공연 5가지",img:"images/p_a56bdea52f.jpg"},
  street:{n:"거리 공연",s:"축제 · 행사",d:"누구나 함께 즐길 수 있는 거리 공연 탱쇼. 마술과 댄스, 불 퍼포먼스까지 관객과 함께 완성합니다.",lead:"지나가던 발걸음을 멈추게 하는 거리 공연. 장소가 어디든, 관객이 누구든 함께 즐길 수 있는 무대를 만듭니다.",who:"모든 연령",where:"거리 · 축제 · 야외 행사",prog:"탱쇼 · 방울가게",img:"images/p_d0aacd7fc8.jpg"},
  school:{n:"학교 공연",s:"학교 행사",d:"학교 행사와 교육 일정에 맞춰 진행하는 공연입니다. 라이트 픽쳐쇼와 방울가게, 두 가지 공연을 준비했어요.",lead:"학교 행사와 교육 일정에 맞춰 진행하는 공연. 라이트 픽쳐쇼와 방울가게, 두 가지 공연을 준비했어요.",who:"초등 · 중등",where:"강당 · 체육관 · 운동장",prog:"라이트 픽쳐쇼 · 방울가게",img:"images/p_018dc77e69.jpg"},
- library:{n:"도서관 공연",s:"무대 공연",d:"도서관에서 만나는 무대 공연. 라이트 픽쳐쇼와 방울가게를 준비했어요.",lead:"도서관에서 만나는 무대 공연. 라이트 픽쳐쇼와 방울가게, 두 가지 공연을 준비했어요.",who:"어린이 · 가족",where:"도서관 강당 · 문화행사실",prog:"라이트 픽쳐쇼 · 방울가게",img:"images/p_bd5e9989cd.jpg"}
+ library:{n:"도서관 공연",s:"무대 공연",d:"도서관에서 만나는 무대 공연. 라이트 픽쳐쇼와 방울가게를 준비했어요.",lead:"도서관에서 만나는 무대 공연. 라이트 픽쳐쇼와 방울가게, 두 가지 공연을 준비했어요.",who:"어린이 · 가족",where:"도서관 강당 · 문화행사실",prog:"라이트 픽쳐쇼 · 방울가게",img:"images/p_bd5e9989cd.jpg"},
+ regular:{n:"정기공연",s:"키즈카페",d:"키즈카페에서 매주 토·일에 만나는 정기공연. 비눗방울, 불빛, 풍선, 마술 공연이 매주 바뀌며 찾아갑니다.",lead:"비눗방울, 불빛, 풍선, 마술 공연이 매주 주말 키즈카페로 찾아갑니다.",who:"키즈카페",where:"카페 안",prog:"매주 바뀌는 공연 4가지",img:"images/rg_team2.jpg"}
 };
-var K=["kids","street","school","library"];
+var K=["kids","street","school","library","regular"];
 
 /* ===== 사진 ===== */
 var IMG={"friend_0":"images/p_f18f797637.jpg","friend_2":"images/p_ce9f8cde82.jpg","friend_4":"images/p_4d9aed7501.jpg","friend_6":"images/p_ffd69d6e47.jpg","light_0":"images/p_b383c8ccc0.jpg","light_2":"images/p_018dc77e69.jpg","light_3":"images/p_bf9d1db3b1.jpg","light_4":"images/p_d0a58e54c3.jpg","bubble_0":"images/p_3f3ec56c7b.jpg","bubble_1":"images/p_a56bdea52f.jpg","bubble_2":"images/p_fb1e261681.jpg","bubble_3":"images/p_bd5e9989cd.jpg","balloon_0":"images/p_9daa6ead8b.jpg","balloon_3":"images/p_4573320617.jpg","balloon_4":"images/p_2c09ff2969.jpg","balloon_2":"images/p_0415f2fc7a.jpg","eulleo_0":"images/p_9331296e26.jpg","eulleo_1":"images/p_8c7295deb3.jpg","eulleo_2":"images/p_75b04a660e.jpg","eulleo_5":"images/p_6d9d51e3a7.jpg"};
@@ -100,13 +101,52 @@ function stage(k){
  '<section class="sec"><h2 class="solo">라이트 픽쳐쇼 공연 구성</h2><p class="intro">8개 프로그램이 이어지고, 관객이 함께하는 순서도 있어요.</p><ol class="run">'+list+'</ol></section>'+
  others(k)+CT}
 
+/* ===== 키즈카페 정기공연 ===== */
+/* 그림, 제목, 설명, 숫자, 숫자 설명 */
+var R_CAFE=[
+["why1","다시 올 이유","지난주에 온 가족도 이번 주에는 새 공연을 봅니다.","85%","“키즈카페에 체험·학습 프로그램이 늘어야 한다”"],
+["why2","퍼지는 후기","부모님이 찍은 사진과 영상이 카페 후기로 이어질 수 있습니다.","49.4%","놀러 갈 곳을 인터넷 카페·블로그에서 찾는 부모"],
+["why3","매주 새 소식","“이번 주말은 비눗방울 쇼”처럼 알릴 거리가 생깁니다.","53.6%","갈 곳을 고를 때 프로그램이 다양한지 보는 부모"],
+["why4","머무는 시간","다음 공연을 기다리며 놀고, 부모님은 차 한 잔 더 합니다.","3.9점","쇼핑몰 가족 행사에서 “계획보다 오래 머물렀다” (5점 만점)"]];
+var R_KIDS=[
+["kid1","상상력","공연에서 본 장면이 아이들의 상상 놀이로 이어집니다.","450명","참여형 공연을 본 만 3~5세 약 450명, 상상 놀이가 더 활발해졌습니다 (미국)"],
+["kid2","배우는 힘","“어떻게 된 거지?” 하는 놀라움이 배우고 싶은 마음을 깨웁니다.","335명","불가능해 보이는 일을 본 만 2~3세, 새 단어를 더 잘 배웠습니다 (미국)"],
+["kid3","창의력","마술을 보고 따라 하며 새로운 생각을 떠올립니다.","1.3배","마술을 배운 만 10~11세가 3분 동안 떠올린 아이디어 수 (영국)"],
+["kid4","표현력","무대에 나와 말하고 움직이며 자신 있게 표현합니다.","39편","국내 연구를 모아 보니, 연극 활동을 한 유아의 언어 표현과 사회성이 좋아졌습니다"]];
+var R_TEAM=[
+["team1","아이 눈높이에 맞춘 공연","어린이집과 유치원에서 아이들을 직접 만나며 만들어 온 공연입니다."],
+["team4","직접 체험하는 참여형 공연","비눗방울 터널에 들어가고 마술 주문을 외치며, 모든 공연에 아이들이 직접 참여합니다."],
+["team2","한 번 계약으로 네 가지 공연","비눗방울, 불빛, 풍선, 마술 공연이 매주 바뀌며 찾아갑니다."],
+["team3","맡기면 끝나는 준비","무대 설치부터 음향, 공연 진행까지 저희가 합니다."]];
+var R_SHOW=[
+{w:"1주차",n:"비눗방울 공연",i:"rg_bubble",a:"관객 위로 비눗방울을 날리는 공연자",d:"마술과 비눗방울이 만나 아이들의 호기심과 상상력을 깨우는 공연입니다.",m:"머리 위로 비눗방울이 쏟아져 다 같이 손을 뻗을 때",f:[["볼거리","손 위에 올라앉는 비눗방울, 공기 대포, 사람보다 큰 대왕 비눗방울"],["함께하기","한 친구씩 무대에 나와 비눗방울 터널 속에 들어가 봅니다"],["현장 확인","바닥이 젖을 수 있어 미끄럼 방지가 필요합니다"]]},
+{w:"2주차",n:"불빛 공연",i:"rg_light",a:"무지개색 LED 불빛을 돌리는 공연자",d:"불이 꺼지면 시작되는 공연입니다. 마술과 LED 불빛으로 공중에 그림을 그립니다.",m:"깜깜한 무대에 좋아하는 캐릭터가 반짝 나타날 때",f:[["볼거리","빛나는 막대와 공, 공중에 나타나는 캐릭터와 꽃과 별"],["함께하기","풍선과 장미로 상상 속의 빛을 함께 꺼내 봅니다"],["현장 확인","공연 구역의 조명을 어둡게 할 수 있어야 합니다"]]},
+{w:"3주차",n:"풍선 공연",i:"rg_balloon",a:"하늘색 풍선 묶음을 아이에게 건네는 공연자",d:"길쭉한 풍선 하나가 순식간에 동물과 꽃으로 변하는 벌룬아트 공연입니다.",m:"눈앞에서 만들어진 풍선을 선물로 받을 때",f:[["볼거리","물고기와 타조, 대왕문어까지 풍선으로 만듭니다"],["함께하기","무엇이 될지 맞혀 보고 풍선 선물도 받습니다"],["현장 확인","풍선을 놓을 무대 옆 공간이 필요합니다"]]},
+{w:"4주차",n:"마술 공연",i:"rg_magic",a:"빨간 지팡이를 든 보라색 재킷의 마술사",d:"신나는 음악에 맞춰 보고, 외치고, 무대에 올라 함께 만드는 공연입니다.",m:"내가 주문을 외치자 마술이 성공할 때",f:[["볼거리","춤추는 지팡이와 색색의 손수건, 끝없이 나오는 리본"],["함께하기","앉은 자리에서 따라 하고, 무대에 나와 꼬마 조수가 됩니다"],["현장 확인","아이들이 앉아서 볼 수 있는 공간이 필요합니다"]]}];
+function rgCards(a){return '<ul class="rg-cards">'+a.map(function(x){return '<li><img src="images/rg_'+x[0]+'.jpg" alt="" loading="lazy" width="960" height="'+(x[3]?552:600)+'"><h3>'+x[1]+'</h3><p>'+x[2]+'</p>'+(x[3]?'<div class="rg-num"><b>'+x[3]+'</b><span>'+x[4]+'</span></div>':'')+'</li>'}).join("")+'</ul>'}
+function regular(){
+ var dl=function(a){return '<dl class="rg-dl">'+a.map(function(x){return '<div><dt>'+x[0]+'</dt><dd>'+x[1]+'</dd></div>'}).join("")+'</dl>'};
+ return '<div class="rg"><header class="ph"><div><h1>키즈카페<br>정기공연</h1><p class="lead">'+P.regular.lead+'</p></div></header>'+
+ '<img class="rg-hero" src="images/rg_hero.jpg" alt="관객 위로 비눗방울을 날리는 공연자와 손을 뻗은 아이들" width="1536" height="784">'+
+ '<section class="sec"><h2 class="solo">매주 토·일, 카페 안에서<br>20분 공연을 하루 5회</h2><ul class="rg-stat"><li><b>5회</b><span>하루 공연 횟수</span></li><li><b>8일</b><span>4주 동안 토·일</span></li><li><b>40회</b><span>한 달 총 공연</span></li></ul></section>'+
+ '<section class="sec"><h2 class="solo">키즈카페가 공연을 하면 좋은 점</h2>'+rgCards(R_CAFE)+'<p class="rg-src">비율: 엠브레인 트렌드모니터 2025 키즈카페 조사, 미취학·초등 자녀를 둔 부모 900명 (방문 장소 선택과 정보 경로는 복수 응답)<br>점수: 호주 쇼핑몰 가족 행사 관람객 280명 조사 (Sit·Birch), 두 관람객 집단의 평균</p></section>'+
+ '<section class="sec"><h2 class="solo">아이들이 공연을 보면 좋은 점</h2>'+rgCards(R_KIDS)+'<p class="rg-src">출처: 메릴랜드대(American Journal of Play, 2018), Stahl·Feigenson(PNAS, 2024), Wiseman 외(PeerJ, 2021), 신동인(한국콘텐츠학회논문지, 2018)<br>공연, 마술, 연극 활동을 다룬 연구이며 매직텔러 공연의 효과를 직접 잰 것은 아닙니다.</p></section>'+
+ '<section class="sec"><h2 class="solo">어린이 공연 전문 매직텔러</h2>'+rgCards(R_TEAM)+'</section>'+
+ '<section class="sec"><h2 class="solo">매주 다른 공연이 찾아갑니다</h2><p class="intro">매번 같은 공연이면 한 번 본 가족은 다시 볼 이유가 줄어듭니다. 그래서 매직텔러는 매주 공연을 바꿉니다. 공연 순서는 예시이며, 바뀔 수 있습니다.</p>'+
+ R_SHOW.map(function(s){return '<article class="rg-show"><img src="images/'+s.i+'.jpg" alt="'+s.a+'" loading="lazy" width="1400" height="1050"><div><p class="rg-week">'+s.w+'</p><h3>'+s.n+'</h3><p>'+s.d+'</p>'+dl(s.f)+'<p class="rg-best"><span>아이들이 가장 좋아하는 순간</span>'+s.m+'</p></div></article>'}).join("")+'</section>'+
+ '<section class="sec"><h2 class="solo">하루 5회, 시간을 나눠 공연합니다</h2><p class="intro">점심시간은 비워 두고, 오후에는 1시간 간격으로 진행합니다. 카페 운영 시간에 맞춰 조정할 수 있습니다.</p><ol class="rg-time">'+["11:00","13:00","14:00","15:00","16:00"].map(function(t,i){return '<li><span>'+(i+1)+'회</span><b>'+t+'</b></li>'}).join("")+'</ol></section>'+
+ '<section class="sec"><div class="rg-show rg-stage"><img src="images/rg_stage.jpg" alt="트러스와 배경막, 스피커를 갖춘 무대 예시 이미지" loading="lazy" width="1200" height="1222"><div><h2>무대부터 음향까지 모두 준비해 갑니다</h2><p>무대가 없는 카페에서도 공연할 수 있습니다.</p>'+dl([["무대","무대가 없는 곳에는 직접 설치합니다"],["트러스","트러스를 세우고 배경막을 걸어 꾸밉니다"],["음향","양쪽 스피커와 음향 장비를 가져갑니다"],["그 밖의 준비","공연에 필요한 작업은 모두 저희가 합니다"]])+'<p class="rg-src">무대 연출 예시 이미지입니다.</p></div></div></section>'+
+ sec("처음이라면 봄 시즌 공연으로 시작하세요",'<p>1년 계약이 부담스럽다면 3개월, 한 계절만 먼저 계약할 수 있습니다.</p><div style="--c:#5b2a8c">'+steps([["3월~5월 · 봄 시즌 공연","네 가지 공연이 세 바퀴를 돌며 총 120회 열립니다"],["5월 · 함께 돌아보기","아이들 반응과 방문객 변화를 보고 다음 시즌을 정합니다"],["6월부터 · 여름 시즌 또는 1년 계약","한 시즌씩 이어 가거나 1년 정기 계약으로 바꿉니다"]])+'</div>')+
+ sec("진행 안내",dl([["포함 서비스","무대 설치, 트러스 배경막, 음향 장비"],["기간","1년 정기 계약, 2027년 3월 시작 (3개월 시즌 계약부터 가능)"],["공연일","매주 토요일·일요일"],["횟수","하루 5회, 회당 20분, 월 40회"],["다섯째 주","공연 여부를 따로 협의"],["취소·해지","공연 변경과 중도 해지 조건을 계약서에 명시"]]))+
+ '<section class="sec"><div class="split"><h2>정기공연 문의</h2><div><p>카페 위치와 공연할 공간의 크기, 시작하고 싶은 시기를 알려 주시면 안내해 드립니다.</p><a class="tel" href="tel:'+TEL2+'">'+TELV2+'</a><br><a class="tel2" href="tel:'+TEL+'">'+TELV+'</a><br><a class="kk" href="'+KAKAO+'" target="_blank" rel="noopener">카카오톡으로 문의</a></div></div></section></div>'}
+
 function contact(){
  var rows=[["전화",TELV,"tel:"+TEL,"전화 걸기"],["휴대전화",TELV2,"tel:"+TEL2,"전화 걸기"],["카카오톡","카카오톡 문의",KAKAO,"채팅 열기"]];
  return '<header class="ph"><div><h1>공연 문의</h1><p class="lead">공연 종류, 날짜, 장소, 관객 인원을 알려 주시면 일정과 비용을 안내해 드립니다.</p></div></header>'+
  '<ul class="ct">'+rows.map(function(r,i){return '<li><a href="'+r[2]+'"'+(i===2?' target="_blank" rel="noopener"':'')+'><div><span>'+r[0]+'</span><b>'+r[1]+'</b></div><em>'+r[3]+'</em></a></li>'}).join("")+'</ul>'+
  sec("문의할 때 알려 주세요",'<ul class="list"><li>원하는 공연 (어린이, 거리, 학교, 도서관)</li><li>공연 날짜와 시간</li><li>공연 장소</li><li>관객 인원과 연령</li></ul>')+
  '<section class="sec"><h2 class="solo">공연 보기</h2>'+idx()+'</section>'}
-function view(k){return k==="home"?home():k==="contact"?contact():k==="kids"?kids():k==="street"?street():stage(k)}
+function view(k){return k==="regular"?regular():k==="home"?home():k==="contact"?contact():k==="kids"?kids():k==="street"?street():stage(k)}
 
 function render(){
  var k=location.hash.slice(1);if(k!=="home"&&k!=="contact"&&!P[k])k="home";
@@ -121,7 +161,7 @@ function render(){
 var io=null,tick=null;
 function fx(rm){
  if(io)io.disconnect();if(tick){window.removeEventListener("scroll",tick);window.removeEventListener("resize",tick)}
- var sel=".ph h1,.ph .lead,.ph .disc,.facts,.sec>h2,.split>*,.prog,.idx li,.steps li,.run li,.strip,.vid,.ct li,.hist div,.hero2 .big,.hero2 .lead,.acts,.say-sub,details,.intro";
+ var sel=".ph h1,.ph .lead,.ph .disc,.facts,.sec>h2,.split>*,.prog,.idx li,.steps li,.run li,.strip,.vid,.ct li,.hist div,.hero2 .big,.hero2 .lead,.acts,.say-sub,details,.intro,.rg-cards li,.rg-show,.rg-stat li,.rg-time li";
  var els=[].slice.call(document.querySelectorAll("#view "+sel));
  els.forEach(function(e){var sib=e.parentNode?[].indexOf.call(e.parentNode.children,e):0;e.classList.add("rv");e.style.setProperty("--d",Math.min(sib,5)*90+"ms")});
  if(rm||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return}
