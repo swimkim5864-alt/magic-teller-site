@@ -1,7 +1,7 @@
 매직텔러 홈페이지 배포 폴더
 
 구성
-- index.html  : 페이지 틀 (소개 + 어린이/거리/학교/도서관 공연 4개 페이지가 한 파일 안에서 전환됩니다)
+- index.html  : 페이지 틀 (소개 + 어린이/거리/학교/도서관/정기공연 5개 페이지가 한 파일 안에서 전환됩니다)
 - style.css   : 디자인
 - app.js      : 공연 내용(글)과 페이지 전환
 - images/     : 공연 사진 (39장)
@@ -18,4 +18,4 @@
 3. 주어진 주소로 먼저 확인한 뒤 Domain settings > Add a domain 에서 구입한 도메인 연결
 Cloudflare Pages 도 같은 방식(Direct Upload)으로 올리면 됩니다.
 
-주소 형태: 도메인/#library 처럼 # 뒤에 페이지 이름이 붙습니다 (home, kids, street, school, library, contact).
+주소 형태: 도메인/#library 처럼 # 뒤에 페이지 이름이 붙습니다 (home, kids, street, school, library, regular, contact).

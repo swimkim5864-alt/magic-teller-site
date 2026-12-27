@@ -188,3 +188,48 @@ footer a{text-decoration:none}
 .mt-t{display:block;margin:.26em 0 0 auto;width:max-content;font-weight:600;font-size:.27em;letter-spacing:.14em}
 .top .wrap{padding-top:6px}
 @media (max-width:760px){.mt{--fs:25px}}
+
+/* ===== 키즈카페 정기공연 ===== */
+.rg{--rg:#5b2a8c;--rg-bg:#f2edf7}
+.rg .ph{grid-template-columns:1fr}
+.rg .ph h1{font-size:clamp(46px,10vw,136px)}
+.rg-hero{width:100%;height:auto;aspect-ratio:96/49;object-fit:cover;object-position:48% 50%;border-radius:22px;margin-bottom:clamp(48px,8vw,96px)}
+.rg-stat,.rg-cards,.rg-time{list-style:none;margin:0;padding:0;display:grid;gap:clamp(16px,2.4vw,32px)}
+.rg-stat{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rg-stat li{border-top:3px solid var(--ink);padding-top:14px}
+.rg-stat b{display:block;font:800 clamp(38px,8vw,104px)/1.15 var(--serif);letter-spacing:-.04em;color:var(--rg)}
+.rg-stat span{display:block;color:var(--mute);font-size:clamp(15px,1.6vw,19px);line-height:1.5}
+.rg-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,64px) clamp(20px,3vw,40px)}
+.rg-cards li{display:flex;flex-direction:column}
+.rg-cards img{width:100%;height:auto;border-radius:22px}
+.rg h2,.rg h3{text-wrap:balance}
+.rg .tel{font-size:clamp(38px,7vw,88px);white-space:nowrap}
+.rg h3{font:700 clamp(25px,2.8vw,38px)/1.3 var(--serif);letter-spacing:-.025em;margin:22px 0 6px}
+.rg-cards p{margin:0 0 16px}
+.rg-num{margin-top:auto;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:18px;background:var(--rg-bg);border-radius:16px;padding:14px 20px}
+.rg-num b{font:800 clamp(32px,3.4vw,46px)/1.2 var(--serif);letter-spacing:-.03em;color:var(--rg);white-space:nowrap}
+.rg-num span{font-size:16px;line-height:1.55}
+.rg-src{color:var(--mute);font-size:14px;line-height:1.7;margin:28px 0 0}
+.rg-show{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,4vw,56px);align-items:center;padding:clamp(28px,4vw,56px) 0}
+.rg-show>img{width:100%;height:auto;border-radius:22px}
+.rg-show h3{font-size:clamp(32px,4vw,52px);margin:0 0 10px}
+.rg-week{display:inline-block;background:#f6d67a;color:#3a1660;font-weight:600;font-size:16px;line-height:1;padding:9px 16px;border-radius:999px;margin:0 0 14px}
+.rg-dl{margin:0}
+.rg-dl div{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.65}
+.rg-dl dt{font-weight:600}
+.rg-dl dd{margin:0}
+.rg-best{background:var(--rg);color:#fff;border-radius:16px;padding:16px 22px;margin:14px 0 0;font-weight:600;line-height:1.6}
+.rg-best span{display:block;font-size:15px;color:#f6d67a}
+.rg-stage{padding:0}
+.rg-stage h2{font-size:clamp(30px,3.6vw,48px);margin-bottom:14px}
+.rg-time{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.rg-time li{background:var(--rg-bg);border-radius:16px;padding:20px}
+.rg-time span{display:block;color:var(--rg);font-weight:600;font-size:16px}
+.rg-time b{font:700 clamp(28px,3.4vw,46px)/1.3 var(--serif);letter-spacing:-.03em}
+@media (max-width:760px){
+ .rg-hero{aspect-ratio:4/3}
+ .rg-cards,.rg-show{grid-template-columns:minmax(0,1fr)}
+ .rg-time{grid-template-columns:minmax(0,1fr);gap:8px}
+ .rg-time li{display:flex;align-items:center;justify-content:space-between;padding:10px 20px}
+ .rg-stat{gap:12px}
+}
