@@ -213,6 +213,7 @@ footer a{text-decoration:none}
 .rg-show{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,4vw,56px);align-items:center;padding:clamp(28px,4vw,56px) 0}
 .rg-show>img{width:100%;height:auto;border-radius:22px}
 .rg-show h3{font-size:clamp(32px,4vw,52px);margin:0 0 10px}
+.rg-hi{color:var(--rg)}
 .rg-week{display:inline-block;background:#f6d67a;color:#3a1660;font-weight:600;font-size:16px;line-height:1;padding:9px 16px;border-radius:999px;margin:0 0 14px}
 .rg-dl{margin:0}
 .rg-dl div{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.65}
@@ -222,7 +223,7 @@ footer a{text-decoration:none}
 .rg-best span{display:block;font-size:15px;color:#f6d67a}
 .rg-stage{padding:0}
 .rg-stage h2{font-size:clamp(30px,3.6vw,48px);margin-bottom:14px}
-.rg-time{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.rg-time{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .rg-time li{background:var(--rg-bg);border-radius:16px;padding:20px}
 .rg-time span{display:block;color:var(--rg);font-weight:600;font-size:16px}
 .rg-time b{font:700 clamp(28px,3.4vw,46px)/1.3 var(--serif);letter-spacing:-.03em}
